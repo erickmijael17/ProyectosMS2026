@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/erpng" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/infra" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/kafka" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/observability" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/orden-py-del" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/services/auth" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/services/catalogo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/services/orden-ms" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/services/pago-ms" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/services/producto" vcs="Git" />
+  </component>
+</project>

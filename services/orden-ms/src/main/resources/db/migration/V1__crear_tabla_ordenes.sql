@@ -1,0 +1,7 @@
+CREATE TABLE ordenes (
+  id BIGINT NOT NULL AUTO_INCREMENT,
+  usuario_id BIGINT NULL,
+  total DOUBLE NULL,
+  estado VARCHAR(255) NULL,
+  PRIMARY KEY (id)
+);

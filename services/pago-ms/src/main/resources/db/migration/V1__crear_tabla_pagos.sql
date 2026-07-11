@@ -1,0 +1,7 @@
+CREATE TABLE pagos (
+  id BIGINT NOT NULL AUTO_INCREMENT,
+  orden_id BIGINT NULL,
+  monto DOUBLE NULL,
+  estado VARCHAR(255) NULL,
+  PRIMARY KEY (id)
+);
